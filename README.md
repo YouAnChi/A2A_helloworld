@@ -203,3 +203,6 @@ graph LR
 ---
 
 通过上述拓扑与流程图，可以完整看到从“名片暴露”到“消息处理”的闭环，当前项目已具备最小可用的 Agent 服务形态，可在此基础上逐步扩展业务逻辑、配置与观测能力。
+[
+](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/helloworld)
+https://www.a2aprotocol.net/zh/docs/a2a-python-sdk-basic
